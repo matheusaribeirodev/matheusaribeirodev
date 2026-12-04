@@ -4,7 +4,7 @@
 <div align="center">
   <img src="boas-vindas.svg" width="600" alt="Bem-vindo ao meu perfil!" />
 </div>
-
+[🇺🇸 English Version](link-do-seu-arquivo-em-ingles.md)
 # 💫 Sobre Mim:
  Estou cursando ADS (Analise e desenvolvimento de sistemas) no Senai-Santana de Parnaíba 2/4.
  
