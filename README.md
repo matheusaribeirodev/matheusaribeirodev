@@ -3,6 +3,7 @@
 
 <div align="center">
   <img src="boas-vindas.svg" width="600" alt="Bem-vindo ao meu perfil!" />
+  [🇺🇸 English Version](#english-version)
 </div>
 
 # 💫 Sobre Mim: 
